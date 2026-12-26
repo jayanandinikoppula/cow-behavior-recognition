@@ -1,0 +1,29 @@
+{
+  "admin": [
+    "cow2026",
+    "Farm Manager"
+  ],
+  "vet": [
+    "vet2026",
+    "Veterinary Officer"
+  ],
+  "jayanandini": [
+    "JN369reddy@jaya",
+    "Farm Manager"
+  ],
+  "jn_reddy": {
+    "role": "Farm Manager",
+    "salt": "5d4a87c74ee73b3aaeec3a20201ad594",
+    "hash": "75645427c0b8bdf2c7a078602c8fdb30328ecfcf507605b94c50e15204e92575"
+  },
+  "tulasi": {
+    "role": "Veterinary Officer",
+    "salt": "5c007bf42e76b8294cf7c4e0e5741bd7",
+    "hash": "3d5d1d8a903470765562fdf93dc05a8010b902be3faef0534adc924e7bd1a764"
+  },
+  "jaya": {
+    "role": "Researcher / Student",
+    "salt": "cb5e2d02bdc6813d85de120575d281e5",
+    "hash": "4d5e376edcc422fd0f9574e1c105b422c78bdddefe08d54cbc7f98e8872526a7"
+  }
+}
